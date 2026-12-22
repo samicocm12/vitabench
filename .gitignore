@@ -1,0 +1,21 @@
+# Personal: paths of your PC, reports and pictures of your games
+settings.ini
+reports/
+*.local.ini
+# Built files, and the private copy of Vita3K
+*.exe
+*.zip
+vita3k/
+build*/
+# Never publish these
+*.vpk
+*.self
+*.so
+*.suprx
+*.skprx
+*.apk
+*.obb
+*.ipa
+*.sav
+*.raw
+*.log
